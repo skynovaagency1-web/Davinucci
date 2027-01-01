@@ -19,6 +19,8 @@ Hash-based client-side routing (`src/pages/`), with a shared museum-hall glass c
 | --- | --- |
 | `#/` | Discover — hero, curated boards and the Pinterest masonry feed |
 | `#/gallery` | The Gallery — interactive cover flow with a glass browser bar, side cards, left action rail, filmstrip and detail overlay |
+| `#/trending` | Trending — Davinucci tv poster shelf with a radial spotlight, labelled dish posters, reflections, glowing floor dots, search, arrows and keyboard scrolling |
+| `#/featured` | Your Video — Davinucci tv detail view: metadata card, centred poster with play, fanned overlapping posters, prev/next arrows and counter, category rail and keyword card |
 | `#/menu` | The Full Menu — all 22 dishes grouped by category, searchable, with quick add |
 | `#/boards` | Craving Boards — the five collections plus saved dishes |
 | `#/kitchens` | The Kitchens — six partner restaurants with signature dishes |
@@ -27,7 +29,7 @@ Hash-based client-side routing (`src/pages/`), with a shared museum-hall glass c
 | `#/contact` | Say Hello — validated contact form and studio details |
 | `#/privacy`, `#/terms`, `#/accessibility` | Policy pages with table of contents and real content |
 
-Every footer link, sitemap link, menu-drawer link, address-bar switcher and bottom page navigator resolves to one of these pages.
+The two Davinucci tv screens use their own dark cinematic shell (`src/cinema/`) instead of the museum-glass chrome; every other page uses the shared chrome. Every footer link, sitemap link, menu-drawer link, address-bar switcher and bottom page navigator resolves to one of these pages.
 
 ## What's inside
 

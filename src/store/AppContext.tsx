@@ -22,7 +22,7 @@ export interface CartLine {
 
 export type Fulfillment = 'delivery' | 'pickup'
 export type Route =
-  | '/' | '/gallery' | '/menu' | '/boards' | '/kitchens' | '/atelier'
+  | '/' | '/gallery' | '/trending' | '/featured' | '/menu' | '/boards' | '/kitchens' | '/atelier'
   | '/contact' | '/orders' | '/privacy' | '/terms' | '/accessibility'
 
 interface AppState {

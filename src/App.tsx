@@ -13,6 +13,7 @@ import MenuDrawer from './components/MenuDrawer'
 import { BrandMark, BrandWordmark } from './components/Brand'
 import PageRouter from './pages/PageRouter'
 import { PAGES } from './pages/pages'
+import CinemaRouter from './cinema/CinemaRouter'
 
 export default function App() {
   const { modalDish, cartOpen, boardsOpen, menuOpen, toast, route } = useApp()
@@ -30,14 +31,22 @@ export default function App() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  const cinema = route === '/trending' || route === '/featured'
+
   return (
     <div className="paper-grain relative min-h-screen bg-canvas">
       <div className="relative z-10">
-        <TopNav />
-        <main>
-          {route === '/' ? <><HeroBoards /><MasonryFeed /></> : <PageRouter />}
-        </main>
-        <Footer />
+        {cinema ? (
+          <main><CinemaRouter /></main>
+        ) : (
+          <>
+            <TopNav />
+            <main>
+              {route === '/' ? <><HeroBoards /><MasonryFeed /></> : <PageRouter />}
+            </main>
+            <Footer />
+          </>
+        )}
       </div>
 
       <DishModal />

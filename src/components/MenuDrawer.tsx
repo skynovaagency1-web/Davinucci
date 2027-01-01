@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Bookmark, ChefHat, Images, LayoutGrid, Mail, ShoppingBag, Utensils, X } from 'lucide-react'
+import { ArrowUpRight, Bookmark, ChefHat, Clapperboard, Images, LayoutGrid, Mail, MonitorPlay, ShoppingBag, Utensils, X } from 'lucide-react'
 import { dishById, dishes } from '../data/dishes'
 import { useApp } from '../store/AppContext'
 import { BrandMark, BrandWordmark } from './Brand'
@@ -33,11 +33,13 @@ export default function MenuDrawer() {
   const links = [
     { n: '01', label: 'The Full Menu', hint: '22 signature dishes', Icon: LayoutGrid, action: () => navigate('/menu') },
     { n: '02', label: 'The Gallery', hint: 'A curated cover flow', Icon: Images, action: () => navigate('/gallery') },
-    { n: '03', label: 'Craving boards', hint: 'Your saved collections', Icon: Bookmark, action: () => navigate('/boards') },
-    { n: '04', label: 'The Kitchens', hint: 'Six partner kitchens', Icon: ChefHat, action: () => navigate('/kitchens') },
-    { n: '05', label: 'Your Orders', hint: 'Live tracking', Icon: ShoppingBag, action: () => navigate('/orders') },
-    { n: '06', label: 'The Atelier', hint: 'Our story', Icon: Utensils, action: () => navigate('/atelier') },
-    { n: '07', label: 'Say hello', hint: 'hello@davinucci.com', Icon: Mail, action: () => navigate('/contact') },
+    { n: '03', label: 'Trending', hint: 'Davinucci tv · poster shelf', Icon: Clapperboard, action: () => navigate('/trending') },
+    { n: '04', label: 'Your Video', hint: 'Davinucci tv · feature view', Icon: MonitorPlay, action: () => navigate('/featured') },
+    { n: '05', label: 'Craving boards', hint: 'Your saved collections', Icon: Bookmark, action: () => navigate('/boards') },
+    { n: '06', label: 'The Kitchens', hint: 'Six partner kitchens', Icon: ChefHat, action: () => navigate('/kitchens') },
+    { n: '07', label: 'Your Orders', hint: 'Live tracking', Icon: ShoppingBag, action: () => navigate('/orders') },
+    { n: '08', label: 'The Atelier', hint: 'Our story', Icon: Utensils, action: () => navigate('/atelier') },
+    { n: '09', label: 'Say hello', hint: 'hello@davinucci.com', Icon: Mail, action: () => navigate('/contact') },
   ]
 
   return (

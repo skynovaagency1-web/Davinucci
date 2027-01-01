@@ -1,7 +1,7 @@
 import type { Route } from '../store/AppContext'
 
 export const VALID_ROUTES: Route[] = [
-  '/', '/gallery', '/menu', '/boards', '/kitchens',
+  '/', '/gallery', '/trending', '/featured', '/menu', '/boards', '/kitchens',
   '/atelier', '/contact', '/orders', '/privacy', '/terms', '/accessibility',
 ]
 
@@ -17,6 +17,8 @@ export interface PageMeta {
 export const PAGES: PageMeta[] = [
   { route: '/', label: 'Discover', eyebrow: 'The discovery feed', title: 'Something worth craving', intro: 'A visual little corner of the internet for your next meal.', group: 'Main' },
   { route: '/gallery', label: 'The Gallery', eyebrow: 'Cover flow', title: 'The Gallery', intro: 'A curated exhibition of signature dishes, one plate at a time.', group: 'Main' },
+  { route: '/trending', label: 'Trending', eyebrow: 'Davinucci tv', title: 'Trending', intro: 'A cinematic shelf of the dishes everyone is ordering right now.', group: 'Main' },
+  { route: '/featured', label: 'Your Video', eyebrow: 'Davinucci tv', title: 'Your video', intro: 'One plate, centre stage — with the full collection just behind it.', group: 'Main' },
   { route: '/menu', label: 'Full Menu', eyebrow: 'À la carte', title: 'The Full Menu', intro: 'Every dish, organised by craving. Add anything in a single tap.', group: 'Main' },
   { route: '/boards', label: 'Craving Boards', eyebrow: 'Collections', title: 'Craving Boards', intro: 'Save what makes you hungry. Come back to it whenever the mood returns.', group: 'Main' },
   { route: '/kitchens', label: 'Kitchens', eyebrow: 'Our partners', title: 'The Kitchens', intro: 'Six independent kitchens, each with a point of view worth tasting.', group: 'Main' },
