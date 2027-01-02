@@ -6,6 +6,7 @@ import { useApp } from './store/AppContext'
 import TopNav from './components/TopNav'
 import HeroBoards from './components/HeroBoards'
 import MasonryFeed from './components/MasonryFeed'
+import PagesDirectory from './components/ExplorePages'
 import DishModal from './components/DishModal'
 import CartDrawer from './components/CartDrawer'
 import BoardsDrawer from './components/BoardsDrawer'
@@ -42,7 +43,7 @@ export default function App() {
           <>
             <TopNav />
             <main>
-              {route === '/' ? <><HeroBoards /><MasonryFeed /></> : <PageRouter />}
+              {route === '/' ? <><HeroBoards /><MasonryFeed /><PagesDirectory /></> : <PageRouter />}
             </main>
             <Footer />
           </>

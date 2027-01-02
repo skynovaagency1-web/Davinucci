@@ -13,7 +13,7 @@ npm run preview
 
 ## Pages
 
-Hash-based client-side routing (`src/pages/`), with a shared museum-hall glass chrome inspired by the cover-flow reference:
+Hash-based client-side routing (`src/pages/`), with a shared museum-hall glass chrome inspired by the cover-flow reference. All 13 pages are reachable from the **All pages** dropdown in the floating nav, the editorial menu drawer, the footer sitemap, and the visible **Every page, one glance.** directory at the bottom of the home feed:
 
 | Route | Page |
 | --- | --- |

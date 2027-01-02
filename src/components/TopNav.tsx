@@ -1,9 +1,11 @@
+import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   Bookmark,
   Menu,
   ChevronDown,
   Clock3,
+  Compass,
   MapPin,
   Search,
   ShoppingBag,
@@ -13,6 +15,7 @@ import {
 import { categories } from '../data/dishes'
 import { useApp } from '../store/AppContext'
 import { BrandMark, BrandWordmark } from './Brand'
+import { PagesDropdown } from './ExplorePages'
 
 const addressOptions = [
   { label: 'Current Location · Kololo', detail: 'Kampala, Central Region', icon: 'pin' },
@@ -28,6 +31,7 @@ export default function TopNav() {
     setCartOpen, setBoardsOpen, addressOpen, setAddressOpen,
     address, deliveryTime, setActiveBoard, setMenuOpen, route, navigate,
   } = useApp()
+  const [pagesOpen, setPagesOpen] = useState(false)
 
   return (
     <header className="fixed inset-x-0 top-3 z-40 mx-auto w-[calc(100%-1.25rem)] max-w-[1480px] sm:top-4 sm:w-[calc(100%-2rem)]">
@@ -141,6 +145,16 @@ export default function TopNav() {
 
         {/* Category row */}
         <div className="no-scrollbar mt-2.5 flex items-center gap-2 overflow-x-auto border-t border-line/70 pt-2.5 sm:mt-3 sm:pt-3">
+          <button
+            onClick={() => { setPagesOpen(!pagesOpen); setAddressOpen(false) }}
+            aria-expanded={pagesOpen}
+            aria-label="Explore all pages"
+            className={`pill h-8 shrink-0 gap-1.5 px-3.5 text-[12px] sm:h-[34px] sm:text-[12.5px] ${
+              pagesOpen ? 'border-ink bg-ink text-white shadow-pill' : 'border-gold/50 bg-champagne/80 text-ink hover:bg-champagne'
+            }`}
+          >
+            <Compass size={13} /> All pages
+          </button>
           {categories.map((cat) => {
             const active = category === cat
             return (
@@ -160,6 +174,8 @@ export default function TopNav() {
           })}
         </div>
       </motion.div>
+
+      <PagesDropdown open={pagesOpen} onClose={() => setPagesOpen(false)} />
 
       {/* Mobile address popover */}
       <AnimatePresence>
